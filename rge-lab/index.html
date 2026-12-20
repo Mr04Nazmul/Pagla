@@ -3,4 +3,9 @@
 <main><h1>RGE Engine Test Lab</h1><div id="view"></div><p id="metrics" role="status">চরিত্র লোড হচ্ছে…</p><p id="systems">Core · Physics · Character · Animation · Navigation · Ragdoll · Vehicle · Cloth · Water · NPC Brain</p>
 <div id="controls"><button data-key="KeyW" aria-label="সামনে">↑</button><button data-key="KeyA" aria-label="বামে">←</button><button data-key="KeyS" aria-label="পেছনে">↓</button><button data-key="KeyD" aria-label="ডানে">→</button><button data-key="ShiftLeft">দৌড়</button><button data-key="Space">লাফ</button></div>
 <p>কম্পিউটারে WASD, Shift ও Space। সামনে ধাপ, শেষে দেয়াল।</p></main>
-<script type="module" src="./lab.js"></script></html>
+<script type="module">
+  import('./assets/pagla-lab.js').catch(error => {
+    document.querySelector('#metrics').textContent = 'ল্যাব চালু হয়নি। ' + error.message;
+    console.error(error);
+  });
+</script></html>
