@@ -20,7 +20,7 @@ async function start(){
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.5))
   document.querySelector('#view').append(renderer.domElement)
   const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
-  const {scene:model,animations}=await loader.loadAsync('./11-Kamal-NPC.glb')
+  const {scene:model,animations}=await loader.loadAsync('./rupnagar-main-character.glb')
   const bodyVisual=new T.Group()
   model.position.y=-.85
   bodyVisual.add(model);scene.add(bodyVisual)
