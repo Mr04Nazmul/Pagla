@@ -1,2 +1,2 @@
 # Known limitations
-No player-facing RGE lab or GTA comparison footage is available in this foundation release.
+Lab covers locomotion and static obstacles. YCD decoding, retargeting, active ragdoll, NPC action execution and vehicle/cloth/water stations are pending. No GTA comparison recording was made.
