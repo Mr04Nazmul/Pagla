@@ -1,3 +1,4 @@
+import {NPCBrain} from './player/npc-brain-v2.mjs'
 import * as T from 'three'
 import R from '@dimforge/rapier3d-compat'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
@@ -33,7 +34,8 @@ const s={p:new T.Vector3(),motionX:0,motionZ:0}
 const people=villagers(scene,{world,cast:()=>null},s,()=>{})
 people.officer('station',-19,105,-17,105,0)
 for(const [i,a] of people.residents.entries())select.add(new Option(a.name,i))
-let actor
+const brains=new Map(people.residents.map(a=>[a,new NPCBrain({role:a.police?'police':'pedestrian'})]))
+let actor,clock=0,decision,nextSense=0,impactEvent
 function choose(){
   actor=people.residents[Number(select.value)]
   s.p.set(actor.x,2,actor.z+2.5)
@@ -42,17 +44,28 @@ function choose(){
   orbit.target.set(actor.x,2.8,actor.z)
   camera.position.set(actor.x+2,3.4,actor.z+4)
   orbit.update()
+  nextSense=0
 }
 select.onchange=choose
 choose()
 button.onclick=()=>{
-  if(actor.model&&!actor.fall)impact(actor,world,new T.Vector3(2.5,0,-1.8))
+  if(actor.model&&!actor.fall){
+    impactEvent={source:'lab-impulse'}
+    impact(actor,world,new T.Vector3(2.5,0,-1.8))
+    nextSense=0
+  }
 }
 let last=performance.now(),acc=0
 renderer.setAnimationLoop(now=>{
   acc+=Math.min(.1,(now-last)/1000);last=now
   while(acc>=1/60){
     acc-=1/60
+    clock+=1/60
+    if(impactEvent||clock>=nextSense){
+      decision=brains.get(actor).update({impact:impactEvent,fallen:!!actor.fall&&!impactEvent,canRecover:!!actor.fall?.recovering},clock)
+      impactEvent=null
+      nextSense=clock+.25
+    }
     if(actor.fall)actor.fall.tick(1/60)
     world.step()
     people.update(1/60)
@@ -60,6 +73,7 @@ renderer.setAnimationLoop(now=>{
   button.disabled=!actor.model||!!actor.fall
   select.disabled=!!actor.fall
   state.textContent=actor.fall?'শরীরের ১৪টি অংশে ফিজিক্স চলছে…':actor.model?actor.name+' · '+actor.cfg.mass+' কেজি · প্রস্তুত':'মডেল লোড হচ্ছে…'
+  if(actor.model&&decision)state.textContent+=' · Brain v2: '+decision.state
   const {clientWidth:w,clientHeight:h}=renderer.domElement
   if(renderer.domElement.width!==Math.round(w*renderer.getPixelRatio())||renderer.domElement.height!==Math.round(h*renderer.getPixelRatio())){
     renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()

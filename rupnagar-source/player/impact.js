@@ -98,5 +98,5 @@ export function impact(a,world,direction){
     for(const p of parts)p.bone.quaternion.slerpQuaternions(p.start,p.rest,f)
     if(blend===1){a.fall=null;a.pause=1;a.coolImpact=2}
   }
-  a.fall={pose,tick,dispose:()=>{if(!target)dispose()}}
+  a.fall={pose,tick,get recovering(){return !!target},dispose:()=>{if(!target)dispose()}}
 }
