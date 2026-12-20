@@ -1,5 +1,6 @@
 # Next
-1. Add a reusable animation mixer and validate skeleton binding with a current game character.
-2. Add a collision-checked character motor and validate gravity, stairs and stopping.
-3. Integrate jointed reactions and navigation, then connect Brain decisions to actions.
-4. Validate vehicles and interactions before police, world and main game integration.
+1. Add the navigation graph and connect Brain decisions to character actions.
+2. Add the vehicle rigid-body and seat interaction adapters.
+3. Connect the existing jointed reaction system to the RGE character interface.
+4. Add cloth and water entities to the browser lab, then test mobile performance.
+5. Investigate a validated YCD decoder before claiming animation conversion.

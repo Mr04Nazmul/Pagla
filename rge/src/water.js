@@ -1,0 +1,1 @@
+export function createWater({ level = 0, density = 1000 } = {}) { return { level, density, depth(y) { return Math.max(0, level-y) }, buoyancy(body, volume, dt) { const d=Math.max(0,level-body.translation().y); if (!d) return 0; const force=Math.min(1,d)*density*9.81*volume; body.applyImpulse({x:0,y:force*dt,z:0},true); return force } } }

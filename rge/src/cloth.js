@@ -1,0 +1,1 @@
+export function createCloth(points, { gravity=-9.81, damping=.92 }={}) { const state=points.map(p=>({...p,previous:{...p}})); return {points:state,fixedUpdate(dt){for(const p of state){if(p.pinned)continue;const vx=(p.x-p.previous.x)*damping,vy=(p.y-p.previous.y)*damping,vz=(p.z-p.previous.z)*damping;p.previous={x:p.x,y:p.y,z:p.z};p.x+=vx;p.y+=vy+gravity*dt*dt;p.z+=vz}}} }
