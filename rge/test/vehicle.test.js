@@ -1,0 +1,2 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import {createPhysics} from '../src/physics.js'; import {createVehicle} from '../src/vehicle.js';
+test('vehicle acceleration and braking are bounded', async()=>{const p=await createPhysics();const v=createVehicle(p,{}, {maxSpeed:10});v.state.throttle=1;for(let i=0;i<120;i++)v.fixedUpdate(1/60);assert.ok(v.state.speed<=10);const before=v.state.speed;v.state.throttle=0;v.state.brake=1;for(let i=0;i<60;i++)v.fixedUpdate(1/60);assert.ok(v.state.speed<before);v.dispose();p.dispose()});
