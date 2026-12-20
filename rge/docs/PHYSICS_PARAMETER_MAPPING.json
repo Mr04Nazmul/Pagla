@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": {
+    "pedbounds.xml": "309d4613a6d374d7e10ffa9d046d89722838aeec6948443d9bc4ddeb76141b6b",
+    "pedperception.meta": "c18e649adc7418a8653bb2704da0031ef265dd0fa20b918f375f2b259f80e178"
+  },
+  "massKg": 97.0,
+  "perception": {
+    "sightM": 60.0,
+    "peripheralM": 5.0,
+    "minAzimuthDeg": -90.0,
+    "maxAzimuthDeg": 90.0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "rupnagar-game-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "@dimforge/rapier3d-compat": "0.19.3"
+  }
+}
