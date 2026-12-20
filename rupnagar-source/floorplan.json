@@ -1,0 +1,1 @@
+{"type":"home","units":"m","space":"local x right, z toward veranda, y up, origin at grade","foundation":[6.38,7.22],"sideWallThickness":0.2,"floorY":0.27,"roomClear":[5.8,5.66],"entryX":0,"doorLeafWidth":0.96,"windowOpenings":3,"bedHeadXZ":[-1.68,-2.53],"construction":"village.js","coordinates":"layout.json","hinges":"components.json"}

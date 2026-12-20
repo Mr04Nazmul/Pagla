@@ -1,0 +1,6 @@
+node_modules/
+public/
+dist/
+proof/
+__pycache__/
+*.blend1

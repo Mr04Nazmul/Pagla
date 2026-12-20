@@ -1,0 +1,90 @@
+#game #openAtlas {
+  position: absolute;
+  right: calc(76px + var(--pad));
+  top: 230px;
+  width: 154px;
+  height: 48px;
+  border-radius: 28px;
+  background: #0c312ee8;
+  border: 2px solid #f1c46d;
+  color: #ffdf92;
+  font-size: 18px;
+}
+#game.portrait #openAtlas {
+  top: 342px;
+}
+body.in-atlas #game,
+body.in-atlas .cart-panel {
+  display: none !important;
+}
+#atlas {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  touch-action: none;
+  cursor: grab;
+  --edge: max(12px, env(safe-area-inset-left), env(safe-area-inset-right));
+  color: #fff4db;
+  font: 600 15px system-ui;
+}
+#atlas:active {
+  cursor: grabbing;
+}
+#atlas button,
+#atlas .atlas-tip {
+  border-radius: 26px;
+  border: 1px solid #ffffff55;
+  background: #0b211fe8;
+  box-shadow: 0 3px 12px #0003;
+}
+#atlas button {
+  min-width: 44px;
+  height: 44px;
+  touch-action: manipulation;
+}
+#atlas button:active,
+#atlas button[aria-pressed="true"] {
+  background: #cf9426;
+  color: #111;
+}
+#atlas #resumeVillage,
+#atlas .atlas-tools {
+  position: absolute;
+  top: max(12px, env(safe-area-inset-top));
+  display: flex;
+  gap: 7px;
+}
+#atlas #resumeVillage {
+  left: var(--edge);
+  border-color: #facb73;
+  color: #ffdf92;
+}
+#atlas .atlas-tools {
+  right: var(--edge);
+}
+#atlas .atlas-scale {
+  position: absolute;
+  right: var(--edge);
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  gap: 8px;
+  font-size: 24px;
+}
+#atlas .atlas-tip {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: max(8px, env(safe-area-inset-bottom));
+  white-space: nowrap;
+  padding: 7px 14px;
+  pointer-events: none;
+  font-size: 13px;
+}
+#atlas #freeVillage {
+  position: absolute;
+  left: var(--edge);
+  top: calc(max(12px, env(safe-area-inset-top)) + 52px);
+  border-color: #facb73;
+  gap: 7px;
+}

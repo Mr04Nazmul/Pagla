@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "Amar-lite.glb",
+    "size": 3574996,
+    "sha256": "8ba9cb1d628c5a6ff56355f5f0121b9f51ddcaa12dd75d6a74d7f33769fb2fab"
+  },
+  {
+    "id": "Amar.glb",
+    "size": 5515952,
+    "sha256": "da7fef5b5c30d64a13077b5876f836b5002a19d5c2367d7b84637e51f792106b"
+  },
+  {
+    "id": "Henley-lite.glb",
+    "size": 3488532,
+    "sha256": "374de536dfd1ba5bb8c0565f72dc3f19b2a362f96f7e935a01794906a00d0854"
+  },
+  {
+    "id": "Henley.glb",
+    "size": 5450772,
+    "sha256": "e8b363ba0ce3c35f7112df7b7238373612871eea5337a98c6ca465f0d6c80468"
+  },
+  {
+    "id": "bamboo_wall_03_ao.jpg",
+    "size": 55475,
+    "sha256": "1bea133f067b023b6e5f55bc601a34df0227448572e17a961f8755d8bc42ff91"
+  },
+  {
+    "id": "bamboo_wall_03_diff.jpg",
+    "size": 123458,
+    "sha256": "219510b9a913f137c520f154dfdbaba743f950071a07daeaa152f7053bcb24fa"
+  },
+  {
+    "id": "bamboo_wall_03_nor_gl.jpg",
+    "size": 92600,
+    "sha256": "392e959892192ca481c6f15754a57459f3c65abae708c05c93e5899fee58f806"
+  },
+  {
+    "id": "bamboo_wall_03_rough.jpg",
+    "size": 35614,
+    "sha256": "d6a45a517fa705b9d38f941347b2180a88877b16591b2b177f543823695cf6c8"
+  },
+  {
+    "id": "bamboo_wall_ao.jpg",
+    "size": 52003,
+    "sha256": "4cee192c90005fd0bd5975d68ebaedafb477d28132376b0a34d1a9d70d2ab5b8"
+  },
+  {
+    "id": "bamboo_wall_diff.jpg",
+    "size": 121016,
+    "sha256": "fc48fc3804f802cd5ab7a1936ae05d59383855b5547168f5680de1591debba6d"
+  },
+  {
+    "id": "bamboo_wall_diff.ktx2",
+    "size": 128431,
+    "sha256": "a46c393fe55a6acdea43c62bfc8ac322627335abe5cda27c4c8ddbb960c8c886"
+  },
+  {
+    "id": "bamboo_wall_nor_gl.jpg",
+    "size": 96676,
+    "sha256": "24197e77ce4f9a7515c81a01ecd5b0a8856668d2fddc0593d17fcbf8b56af411"
+  },
+  {
+    "id": "bamboo_wall_rough.jpg",
+    "size": 41273,
+    "sha256": "bc0c7496fafceaaacd975fa0ac60f5ad6a814b2d3573c539bd03106f61470bb2"
+  },
+  {
+    "id": "bananas.glb",
+    "size": 347700,
+    "sha256": "49898498902ccf3dad2e9710c0a553036036f38232dc2619a7efaae0348ecb61"
+  },
+  {
+    "id": "bark_brown_01_ao.jpg",
+    "size": 96607,
+    "sha256": "d7a6bdec1b7c5b1f9df45ed144e4074d9341582975729a7a5e8333c3e8d29a70"
+  },
+  {
+    "id": "bark_brown_01_diff.jpg",
+    "size": 729893,
+    "sha256": "4213441aebcb72b9911f5a860e9ce74a61a8f6ce3b9c23d1f204173e7e7f6066"
+  },
+  {
+    "id": "bark_brown_01_diff.ktx2",
+    "size": 252224,
+    "sha256": "9cf55d3a270eb5aefa94800a04a34bd021f8290fbb72c34c13f78c1aea0c9bfd"
+  },
+  {
+    "id": "bark_brown_01_nor_gl.jpg",
+    "size": 343660,
+    "sha256": "7183a0edb4bf408b44c2bced86104ba12da48a835600d779a025b5a934a071cd"
+  },
+  {
+    "id": "bark_brown_01_rough.jpg",
+    "size": 27181,
+    "sha256": "19e9b822a9946343af9ac5440f0b6dfd2f500e9724d7e4dd0f90179ac649dec2"
+  },
+  {
+    "id": "basis/basis_transcoder.js",
+    "size": 57529,
+    "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
+  },
+  {
+    "id": "basis/basis_transcoder.wasm",
+    "size": 527333,
+    "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
+  },
+  {
+    "id": "brass_pot_01.glb",
+    "size": 121472,
+    "sha256": "dce9c16f231e032259ff0a4ce7fc2e3fc03dd4fe2a229198240266de073e9b37"
+  },
+  {
+    "id": "brown_mud_ao.jpg",
+    "size": 74115,
+    "sha256": "c0a3506aa42e1d1b6b76a5bc94bd0883b2c71736a0529fbd8c7c45fd95338a56"
+  },
+  {
+    "id": "brown_mud_diff.jpg",
+    "size": 156427,
+    "sha256": "7656f1249fc24eaceadc9603bcdba628a2f45987c723709c3e376eb0f7097a47"
+  },
+  {
+    "id": "brown_mud_diff.ktx2",
+    "size": 134431,
+    "sha256": "90d835063b842930178f1b78ab172cdadf8d5f211b1122197886a06613580ad1"
+  },
+  {
+    "id": "brown_mud_nor_gl.jpg",
+    "size": 320770,
+    "sha256": "ac3d1b850808afb55118a92b836ea666bd0954c568b31dbf5036651ed1d42d16"
+  },
+  {
+    "id": "brown_mud_rough.jpg",
+    "size": 42906,
+    "sha256": "20da155f1ee7d7c8f7ad42cacea4f123e5e68fb166f7d681abfa0fd2ea7a018e"
+  },
+  {
+    "id": "cardboard_box_01.glb",
+    "size": 180184,
+    "sha256": "f70fa864612834c2cce9a08c22cd15f4af0dc568877b4c18466d56c625383638"
+  },
+  {
+    "id": "clay_plaster_ao.jpg",
+    "size": 17210,
+    "sha256": "675642c11411158e0885003cfd3bedc47d908f3f30032e828e5e671a5ddc7b1b"
+  },
+  {
+    "id": "clay_plaster_diff.jpg",
+    "size": 23801,
+    "sha256": "d1015df1e565e7313931488e65dbd9750b63e6978edd7f2d76a257eb6ca6137b"
+  },
+  {
+    "id": "clay_plaster_diff.ktx2",
+    "size": 39653,
+    "sha256": "7734be6233602a5c46ff9f7c388f8f4afbc59f5f1f28a7d99759dcb58207ab0d"
+  },
+  {
+    "id": "clay_plaster_nor_gl.jpg",
+    "size": 78931,
+    "sha256": "4f71e664d72e1b449920c1d74a80610757c1c29545f10bc451263f15a77b8f68"
+  },
+  {
+    "id": "clay_plaster_rough.jpg",
+    "size": 17642,
+    "sha256": "f334007ded43d7474bbe0b88eb1ce28b606dd7267da05e0fed2aff141a3d358b"
+  },
+  {
+    "id": "dawn.hdr",
+    "size": 1475077,
+    "sha256": "ee70fb8c8fb3e34566802191d83b299e179ecc392b97639e6c750f66e161c8e2"
+  },
+  {
+    "id": "dirt_floor_ao.jpg",
+    "size": 60513,
+    "sha256": "b80e43dc1136031a6d9c73d18c0672d401e99928d70722f018e7a255a2fc15f8"
+  },
+  {
+    "id": "dirt_floor_diff.jpg",
+    "size": 903417,
+    "sha256": "6c2e7f1c5eab8239fec561f255c607d0e3a86046925ba3a8b9340805efc1ab62"
+  },
+  {
+    "id": "dirt_floor_diff.ktx2",
+    "size": 225244,
+    "sha256": "6370d03754326afad24539c27cdde3c4b705a8d50ae42ae59305abb08f475084"
+  },
+  {
+    "id": "dirt_floor_nor_gl.jpg",
+    "size": 148895,
+    "sha256": "16932eac8a7ce195be8614b5283856bef0075f939a0d49594e69cf6fb1607796"
+  },
+  {
+    "id": "dirt_floor_rough.jpg",
+    "size": 13865,
+    "sha256": "e16273a009f0f588f03580f22fa6bedb82d377dc88dca1dad698ce116a46b6ce"
+  },
+  {
+    "id": "drive-motion.glb",
+    "size": 264708,
+    "sha256": "6888f4caf2bcc864336ca5eb6d66f32617b28f945160df80d5a7813214751035"
+  },
+  {
+    "id": "fauna/CREDITS.txt",
+    "size": 516,
+    "sha256": "3c9aa6d2ca4f9a109e2658c6ed87a8d17bb83d0308e2c358c9737064879154e4"
+  },
+  {
+    "id": "fauna/art.txt",
+    "size": 1426,
+    "sha256": "ef98babd771c206032e005f3d440a1e610df409d9a9191f03e64deaa4abefbd9"
+  },
+  {
+    "id": "fauna/audio.txt",
+    "size": 836,
+    "sha256": "dabb2ee881522112ee70539aec179f3a639b8fc58e6a7ca06df2791fabd51537"
+  },
+  {
+    "id": "fauna/cattle.bin",
+    "size": 962412,
+    "sha256": "155047b8a6e407f5b343c79358ec95fcc6ddb2e71db42fb750239059ffb4fff9"
+  },
+  {
+    "id": "fauna/cattle.json",
+    "size": 54786,
+    "sha256": "a4af99d0a66bf07cdbc5607b459522117aff5e044d4859be8acab7ceb692cf2e"
+  },
+  {
+    "id": "fauna/cattle.webp",
+    "size": 46578,
+    "sha256": "a42d865d6a7f10c8e205f71724bea55f983634da562ea04a7fbb41b19a8c4887"
+  },
+  {
+    "id": "fauna/cattle_01.mp3",
+    "size": 17388,
+    "sha256": "db6f305a22b6f36ce27f5e5c6b7bfc7b4184d1f74ab711080918501efa1106bb"
+  },
+  {
+    "id": "fauna/chicken_10.mp3",
+    "size": 18642,
+    "sha256": "0a41e7b9e617e6691b5f268d6afd1d72207a7798af442f981bb0547bb16c340a"
+  },
+  {
+    "id": "fauna/cow.bin",
+    "size": 734172,
+    "sha256": "230f19c50cc86f8a1ab8a265eb3e1aabd7c4137d65ac035cfdb8054d765a744a"
+  },
+  {
+    "id": "fauna/cow.json",
+    "size": 45082,
+    "sha256": "042e42baaa11e38d5c5443708c102dfc1b107634ee7330c209567def9a97c7cd"
+  },
+  {
+    "id": "fauna/cow.webp",
+    "size": 44670,
+    "sha256": "db600400a00c263c732a07e1983f6ad6bae42acd1b4274141bbcc53433e5800f"
+  },
+  {
+    "id": "fauna/crow.bin",
+    "size": 240096,
+    "sha256": "ee0c9aac36c3de3388bbb31359c7f4d8c282610e6dea8be9a6886542287d0f6e"
+  },
+  {
+    "id": "fauna/crow.json",
+    "size": 31748,
+    "sha256": "bd76a5eea08c34e4996aad730f3a18acc42a7f2f7d246612a583cd7d3494a875"
+  },
+  {
+    "id": "fauna/crow.webp",
+    "size": 3150,
+    "sha256": "ad9ce1b949ae4bd4f21255b969923347f3702bfccbdb5f7a951f328f48c6962d"
+  },
+  {
+    "id": "fauna/day_tropical_10.mp3",
+    "size": 250818,
+    "sha256": "f7b31b0492548c4060da8e6926c948eb882308707a7d38c05de4246311864cca"
+  },
+  {
+    "id": "fauna/dog.bin",
+    "size": 953436,
+    "sha256": "e2b3daa27b52137b950e5563876e5bd9d1ac06bd468aa85c6c29a7e139e9ef6d"
+  },
+  {
+    "id": "fauna/dog.json",
+    "size": 50140,
+    "sha256": "fcce4e25351cf0f48f0e411f14246469a9d54464843fe2384c81b8fa15e87b67"
+  },
+  {
+    "id": "fauna/dog.webp",
+    "size": 27606,
+    "sha256": "ba482e5aab410fdd0a2a8dc8f8d6d6eea8350d9858338a62f7448702d7b98f01"
+  },
+  {
+    "id": "fauna/goat.bin",
+    "size": 356328,
+    "sha256": "2a43596ea63dcd73d31ea2f9491770c3de26f7a86ffa72e4604e475676abbf4b"
+  },
+  {
+    "id": "fauna/goat.json",
+    "size": 21097,
+    "sha256": "4257e305d0db1adac6b461c9554d22b21052411a647df024cb9f1635ae505e29"
+  },
+  {
+    "id": "fauna/goat.webp",
+    "size": 14180,
+    "sha256": "3f05b6a6edeef71fbb54fe613658a3e96d59a41cd96453460158a7cacba2fcf6"
+  },
+  {
+    "id": "fauna/hen.bin",
+    "size": 31320,
+    "sha256": "04881b4542f463b2bcf91ec09fc91429f2c2b334930692777f267c77301c0572"
+  },
+  {
+    "id": "fauna/hen.json",
+    "size": 7066,
+    "sha256": "855549f714f8b0e6dc3eb0efd5a097be6f950fc1c074c02b3688bd8c706d4919"
+  },
+  {
+    "id": "fauna/hen.webp",
+    "size": 2766,
+    "sha256": "906a637289ea8c54f887d21aa593177e40d752c41f4ae860eeef070bd5b65376"
+  },
+  {
+    "id": "fauna/sources",
+    "size": 1317,
+    "sha256": "1379f8a693b65e97fdd184f769930fb31e4859862be8b60062964dc7b05406ab"
+  },
+  {
+    "id": "fern_02.glb",
+    "size": 136812,
+    "sha256": "b48502e0bc7df6b9833a2915b113fbbc6ebbb1c7a699822bbe9e8ae52f65b951"
+  },
+  {
+    "id": "food_ginger_01.glb",
+    "size": 170580,
+    "sha256": "719b7911abec0b1cd9fdedc22319459e308d613fb406a805ccbe1e4973ca47c0"
+  },
+  {
+    "id": "food_lime_01.glb",
+    "size": 157716,
+    "sha256": "39a492c1b4389dd96d94261bd0dd863a80f617eb47434c5c49950231951fa4b1"
+  },
+  {
+    "id": "grass_bermuda_01.glb",
+    "size": 82556,
+    "sha256": "68e5a63ccec3959eb73dccf8e596a4d507b304800e7f57c35115939d741b8886"
+  },
+  {
+    "id": "henley-face.jpg",
+    "size": 106675,
+    "sha256": "a251a8757d68bc6d64f7175f992c5c6b010c00c37e37aecc13a610c991ecd1b9"
+  },
+  {
+    "id": "leafy_grass_ao.jpg",
+    "size": 97352,
+    "sha256": "e5d9bb277b5d7306f9c7d19e0ab04667e060cf1a833b3f3d7e91c4884da63d76"
+  },
+  {
+    "id": "leafy_grass_diff.jpg",
+    "size": 1195394,
+    "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a"
+  },
+  {
+    "id": "leafy_grass_diff.ktx2",
+    "size": 269655,
+    "sha256": "c5ef21a5a069f9b4f925adc6e141dc47b658fc59f388e97f6b790009a556dbb6"
+  },
+  {
+    "id": "leafy_grass_nor_gl.jpg",
+    "size": 224410,
+    "sha256": "0bc972805c15703920af21e1432b6b7f065d5f7e68ff301dc17b80c1f3aa2cd3"
+  },
+  {
+    "id": "leafy_grass_rough.jpg",
+    "size": 27477,
+    "sha256": "a1eb705789b3e7197a275def3f03ad32b72717eec8525bcdef9a619696ceeaa0"
+  },
+  {
+    "id": "library/island_tree_03-0.glb",
+    "size": 3289760,
+    "sha256": "5129fe20edf02c5b6025e7dbe23c18df08b7dc57bb3f77f5932d7faf1be7fedb"
+  },
+  {
+    "id": "library/island_tree_03-1.glb",
+    "size": 601308,
+    "sha256": "d9761ec7e284483509177f89c3b913dfe1c7d99ac544745196c245b780186c14"
+  },
+  {
+    "id": "library/island_tree_03-2.glb",
+    "size": 162360,
+    "sha256": "e324bb2fee84e2b8bd8cd8b91a62154d7c357b7d658f1f1b3b2d33b1ef31e4bf"
+  },
+  {
+    "id": "library/jacaranda_tree-0.glb",
+    "size": 3766384,
+    "sha256": "99f33e123d1aa9f5076ecb014849c706b563138ea30bd3fb7dabc16c15c6c6ff"
+  },
+  {
+    "id": "library/jacaranda_tree-1.glb",
+    "size": 698284,
+    "sha256": "1ffe4a7c3c7572d2971eb9cdcbb1d33384a0e35dc92560e9febfae8ebc9ba3c3"
+  },
+  {
+    "id": "library/jacaranda_tree-2.glb",
+    "size": 174756,
+    "sha256": "37c9112d1f70e23424cbaef146a6ba2ef2b22235a063d78eb0cedb2612eb8be7"
+  },
+  {
+    "id": "library/tree_small_02-0.glb",
+    "size": 3377672,
+    "sha256": "a9966d6071ed1d6766c130ef673056869b0c6b35a99f5f28f5d0e5d779878734"
+  },
+  {
+    "id": "library/tree_small_02-1.glb",
+    "size": 641608,
+    "sha256": "5e8aa9ef12e002d124b73b6bd9d59a672b232293a7a4ac40776bc6874685939b"
+  },
+  {
+    "id": "library/tree_small_02-2.glb",
+    "size": 163980,
+    "sha256": "3e3ae68643c0c9313b9da9a49ce3f3ea4d3c451e00bbe6cffb0bdb99b7672a68"
+  },
+  {
+    "id": "long_life_food.glb",
+    "size": 189992,
+    "sha256": "e5b16344d8f43eb4b28338d4ab18708941bd95a0b48f002e0953029c778014a7"
+  },
+  {
+    "id": "market/asphaltdiff.jpg",
+    "size": 635143,
+    "sha256": "28bfd71288b364f825e0feb750e487410422d80bf3c31d32da01cae3bf085b58"
+  },
+  {
+    "id": "market/asphaltnor_gl.jpg",
+    "size": 560227,
+    "sha256": "7a58cb4460f75b66359b8e19bc92585554a79c2b0009e2b9e21eccac0a58d3f6"
+  },
+  {
+    "id": "market/asphaltrough.jpg",
+    "size": 312445,
+    "sha256": "19ca745417e36a1cd1114411801933b3144a351d1409d0d9caa1046b9a20c0ec"
+  },
+  {
+    "id": "market/board0.jpg",
+    "size": 41535,
+    "sha256": "364ef74e3f6444e07c5e67182fadb4de267116520a7ac583b84cda71ce280b1f"
+  },
+  {
+    "id": "market/board1.jpg",
+    "size": 37460,
+    "sha256": "7c2d8c48f57d1b7869090c5daa1763953f71806e876fd9d8b7d8ba465889deb2"
+  },
+  {
+    "id": "market/board10.jpg",
+    "size": 44018,
+    "sha256": "2cdd0cd4b5186028c520136e4e18dff95a56c7d3b76bd47c60380d61f1af3871"
+  },
+  {
+    "id": "market/board11.jpg",
+    "size": 37358,
+    "sha256": "18abb8cbb732c0e826fc71c1f6fa244a7b78f15dfd124afe286e72f2fe943332"
+  },
+  {
+    "id": "market/board12.jpg",
+    "size": 49334,
+    "sha256": "eae8e9f0b14c67f1acac2de242003044dc3ec93317416c8afa4b591b69440d21"
+  },
+  {
+    "id": "market/board13.jpg",
+    "size": 53719,
+    "sha256": "95ea63e264dfe545264b92a91283d6ebe039d6e52a90c2061b03b5f22f96e0d1"
+  },
+  {
+    "id": "market/board14.jpg",
+    "size": 49087,
+    "sha256": "f916d833b539e45d18535cfcec614b381ccaddc5cebcbd735fc651270307e4d8"
+  },
+  {
+    "id": "market/board15.jpg",
+    "size": 36906,
+    "sha256": "24b7e9ee79bde3a63dda6e8a6c44b666e1eab3c38e252a365c48075a3b3419eb"
+  },
+  {
+    "id": "market/board16.jpg",
+    "size": 44299,
+    "sha256": "2c5529522d955e4d6dda5d2d65dde3c557c7d7c4564332ca16ae7aac8e49f4da"
+  },
+  {
+    "id": "market/board17.jpg",
+    "size": 44185,
+    "sha256": "e52b5bd97c8bc2066d44215abe2d2e674fce671fb47a21a33e643ccb23851460"
+  },
+  {
+    "id": "market/board18.jpg",
+    "size": 66181,
+    "sha256": "c8bdd31219d4c158af1503d21f2f431a2c3d2410fb208bd528a22525be9ce3fa"
+  },
+  {
+    "id": "market/board19.jpg",
+    "size": 56498,
+    "sha256": "76612f3a541ffb46fda090083ef4b26524a17d7c6181804c5091782dd783bc7b"
+  },
+  {
+    "id": "market/board2.jpg",
+    "size": 41907,
+    "sha256": "a78ba30930560e035ea8ea7ee20fb165428e5f267c86e5af7f47bd6aa09b36ae"
+  },
+  {
+    "id": "market/board20.jpg",
+    "size": 55928,
+    "sha256": "c0dc30de48f82ad2e27f704c6af5e30100546ebd95ff207ccd90984ddc67f729"
+  },
+  {
+    "id": "market/board21.jpg",
+    "size": 53573,
+    "sha256": "b04fee35edda6f219dd8eba9c1b213a341ab16df0ab9575d2dc739e292f517d0"
+  },
+  {
+    "id": "market/board3.jpg",
+    "size": 46159,
+    "sha256": "f22766e01b83cc99796a7d066ed0365dbce8c1512c7efdfb6f0fe39f1c1087ad"
+  },
+  {
+    "id": "market/board4.jpg",
+    "size": 40998,
+    "sha256": "a26eebaaceb68417920a5e0b5ed12fce2117fdd3b493ea8b32544d53a821e0fc"
+  },
+  {
+    "id": "market/board5.jpg",
+    "size": 41982,
+    "sha256": "a036fdb8c1d71db76361db98c89ee6c7e0deacffb3e4fc64d7d9067168ffc885"
+  },
+  {
+    "id": "market/board6.jpg",
+    "size": 42576,
+    "sha256": "106ab386eb15430a4f79f86448a49ed8e99695c13c33cc03b77179e8168851da"
+  },
+  {
+    "id": "market/board7.jpg",
+    "size": 42313,
+    "sha256": "b94c5b5a0fc821386e60a91b0a96afd07c24fcfa28da47fbab94abf946a792de"
+  },
+  {
+    "id": "market/board8.jpg",
+    "size": 45386,
+    "sha256": "e3e7cf22e985ffb85a8fce739b76e1b86393fbd782fce556fc3836937c7dab81"
+  },
+  {
+    "id": "market/board9.jpg",
+    "size": 43063,
+    "sha256": "1c2d40ef7a2bbcf1745ed2101d1bce48e948abfdf2cf5c453f269daad3b2c3b3"
+  },
+  {
+    "id": "market/brickarm.jpg",
+    "size": 242769,
+    "sha256": "92ed3b48801057a69599859ae43142065d9963f02d7f2837ccfd859105bc99ff"
+  },
+  {
+    "id": "market/brickc.jpg",
+    "size": 431396,
+    "sha256": "82ea6556da9a1a9a98decd6d89feda0b208a91b86449a88ea9d537d644f389e1"
+  },
+  {
+    "id": "market/brickh.jpg",
+    "size": 43633,
+    "sha256": "b253688229b08b5fa0ab60407ef74ef2e8665ec1ddc84e4bd42a0cc786f53edd"
+  },
+  {
+    "id": "market/brickhd.jpg",
+    "size": 1826100,
+    "sha256": "6161896f934bb63e33e0dc7b6c1a8628a03ffd6afcea467ed8cc96bdd434e039"
+  },
+  {
+    "id": "market/brickmax.jpg",
+    "size": 7295225,
+    "sha256": "9d70c187205b59ce3c2bff103a0a2c42a632e1597c3e64d1c1b4b067646ab8e9"
+  },
+  {
+    "id": "market/brickn.jpg",
+    "size": 288885,
+    "sha256": "0192d3a3b9d675d6268144cae27d456f147f83b870213579fd825aebeaf5409b"
+  },
+  {
+    "id": "market/col_1.jpg",
+    "size": 788593,
+    "sha256": "aeb7a1487b77aec55e39de662def4d371f5c7c617f62d1f291d7f9932ffebdc9"
+  },
+  {
+    "id": "market/col_2.jpg",
+    "size": 887747,
+    "sha256": "cded7066e78b8060e4fe4fe382f854739dc8d6f42da6ec99edc0a4ef811b5093"
+  },
+  {
+    "id": "market/eartharm.jpg",
+    "size": 301453,
+    "sha256": "b041062a85edcb274167eb358c7ffce9b19112fa66539cf4f00873cb576efb4e"
+  },
+  {
+    "id": "market/earthc.jpg",
+    "size": 503245,
+    "sha256": "c9b81467af7e18a70918ecd1ac6942e18aeed26a2151280034179ac2e0afa655"
+  },
+  {
+    "id": "market/earthh.jpg",
+    "size": 79632,
+    "sha256": "535720e4336119699a539810e8972c52d12693c30076c439710c92bdc32534c4"
+  },
+  {
+    "id": "market/earthhd.jpg",
+    "size": 2159887,
+    "sha256": "df37682d91bce5ec6d6ad61e6583650f92b3fbd0be642a32672df964354f269b"
+  },
+  {
+    "id": "market/earthn.jpg",
+    "size": 604463,
+    "sha256": "bbb4d3005f7f45c2a4b8294978bc3034bad296d3269771702dbcd8888fe6684a"
+  },
+  {
+    "id": "market/inland0.jpg",
+    "size": 63924,
+    "sha256": "e1d6beb2d59818c2ea4aeac622636f5e06e6f75421bdc84f3e6d43f0a9c93d8f"
+  },
+  {
+    "id": "market/inland1.jpg",
+    "size": 56678,
+    "sha256": "81e985a3010b89c264e67ace0a0557b048ced9ca6d8a42bbbb0ff1fafac9a523"
+  },
+  {
+    "id": "market/inland2.jpg",
+    "size": 70059,
+    "sha256": "d9322d5c444c1b247a8b3441393547e26bd6538b8350cac00281ba320375bed1"
+  },
+  {
+    "id": "market/inland3.jpg",
+    "size": 56800,
+    "sha256": "c52aba3da2a67fc7b54d4ae90d48b34223d2fed0372f6a9f1d97a4b083f9f19c"
+  },
+  {
+    "id": "market/inland4.jpg",
+    "size": 57773,
+    "sha256": "0cdf843a662c697bf22e57dbc2e90d575bbccfb058c5a20cc4f3b4101a427fac"
+  },
+  {
+    "id": "market/inland5.jpg",
+    "size": 46125,
+    "sha256": "adf88c5243658591544c16cdf44d8f029cb361b39e0ecba119572935cadfd8af"
+  },
+  {
+    "id": "market/limearm.jpg",
+    "size": 299880,
+    "sha256": "8f48fbc2c7a2cdd7e041fcadad720e83af51d337cee8fef75255b51c0d6fdeb9"
+  },
+  {
+    "id": "market/limec.jpg",
+    "size": 284638,
+    "sha256": "5222ba560e99723a70f2ee99c1b6b759e3ff1285b5754bf381e7a22a16e0949b"
+  },
+  {
+    "id": "market/limeh.jpg",
+    "size": 51050,
+    "sha256": "b337d236fb66c0535853803def587cfb6108a6da096de0e37399fb9c5720a278"
+  },
+  {
+    "id": "market/limehd.jpg",
+    "size": 1283993,
+    "sha256": "9bfb676ee280d9ad2c1ce1f2a2b0434e51a2b1b61cb772102ad1efc3bee09309"
+  },
+  {
+    "id": "market/limen.jpg",
+    "size": 366436,
+    "sha256": "45330826122372a0193143ca49781f3fd131a95cc445e6b002d48c0777ac6278"
+  },
+  {
+    "id": "market/mossarm.jpg",
+    "size": 88664,
+    "sha256": "b302810180b9e2ae89fb79fb87c00ae463091dec27375020084bc83a48ca66e3"
+  },
+  {
+    "id": "market/mossc.jpg",
+    "size": 191906,
+    "sha256": "d01de419a744fe3b71f6c13f1a8de877ed9773a601df76a63b7a205302cf067c"
+  },
+  {
+    "id": "market/mossh.jpg",
+    "size": 16103,
+    "sha256": "24082bf085d37cea1bb1a2c4d523fe5b2f890a5b0144ff430348ddd0e153bebe"
+  },
+  {
+    "id": "market/mosshd.jpg",
+    "size": 947843,
+    "sha256": "a8c2e9a7df4c650124826fc25ab2681aade4014a1d99e2bd4684a24e6dea5891"
+  },
+  {
+    "id": "market/mossn.jpg",
+    "size": 270487,
+    "sha256": "77e721872af20b97dad63a19d21ddb6da88a14b204d4975e7cae0daae00d5c13"
+  },
+  {
+    "id": "market/nor_gl.jpg",
+    "size": 828071,
+    "sha256": "f6955bbdead9f023f2357f6f8808ed49627d10882cd2a3cb6b5a5ace155abc45"
+  },
+  {
+    "id": "market/packet0.jpg",
+    "size": 41669,
+    "sha256": "13907b42e7f20cdfb0bb959b62e9355b2dce5ff40333aecaca4e967e37a389c0"
+  },
+  {
+    "id": "market/packet1.jpg",
+    "size": 40030,
+    "sha256": "d0e9837f1f238730a336eefcc7262acee5056d1fe1f5d7549a0ee30297b819d2"
+  },
+  {
+    "id": "market/packet2.jpg",
+    "size": 48159,
+    "sha256": "543cc58e2bb7ed0b0afb8c410b82695fcdc6c6b54c83e4d6ef1bec40462de6a1"
+  },
+  {
+    "id": "market/packet3.jpg",
+    "size": 45904,
+    "sha256": "7ad95822db4ed6de1c6bc42902d4f2e53ca3c38156a8a2410a5f5ef25c2e63b8"
+  },
+  {
+    "id": "market/packet4.jpg",
+    "size": 41525,
+    "sha256": "07cfcab7174730c073cc02fbaff8e46719c94c823078eea8e6853d3d0bcf7746"
+  },
+  {
+    "id": "market/packet5.jpg",
+    "size": 41575,
+    "sha256": "bce33f60fb24a5bbffa3ca7c123e68cd68be100908bf827961d576bb3dc5c914"
+  },
+  {
+    "id": "market/packet6.jpg",
+    "size": 41420,
+    "sha256": "77c0defe97945c2a18db651fb7aa67e87dc147741f9faa63b02ba2b71dabbd5c"
+  },
+  {
+    "id": "market/packet7.jpg",
+    "size": 41978,
+    "sha256": "24096b752ecd0fba426d63c1d6aa79323500172b7caea8bf9b30ecafffaced61"
+  },
+  {
+    "id": "market/plankarm.jpg",
+    "size": 167547,
+    "sha256": "ad9fd2b015e05f872cb5ad2b0b95cebda110527f8df06f6dab1e86e6106ce12b"
+  },
+  {
+    "id": "market/plankc.jpg",
+    "size": 319064,
+    "sha256": "8259d438909ae8c05b17753b457a0c0f01049f8d850141191ab1f16765b63e52"
+  },
+  {
+    "id": "market/plankh.jpg",
+    "size": 29479,
+    "sha256": "a8855ff52e0e34ca75c646fa41cb3c084dd64031860d4bf24393347ba19c2724"
+  },
+  {
+    "id": "market/plankhd.jpg",
+    "size": 1564205,
+    "sha256": "187208d59b9255a1920cd3ce17313efe1ac26018c33c87867f186b1df2ef3f2a"
+  },
+  {
+    "id": "market/plankmax.jpg",
+    "size": 7075046,
+    "sha256": "281b95506aa2e60d1d02de09ed37cc61c41c736686f052dbef282e8b027563dd"
+  },
+  {
+    "id": "market/plankn.jpg",
+    "size": 102653,
+    "sha256": "49240b356ea06f9fd4939e677a15c3bfe3b75c98aa0d45e41d37b8a4cb2d4167"
+  },
+  {
+    "id": "market/probes.bin",
+    "size": 57600,
+    "sha256": "ac808a5de0a40697fae5c7d67718e0300c276fadbf16b0f5b50f32b461518536"
+  },
+  {
+    "id": "market/school.jpg",
+    "size": 76062,
+    "sha256": "8c887a73c3d939697e6ae0d947bd2253713b07166931533607fe05573c4680be"
+  },
+  {
+    "id": "market/sheetarm.jpg",
+    "size": 230155,
+    "sha256": "69dd50b552da68d066fa5ad68f3451b1c0f72a4f5dd3cf8292f45b4c3c50bf25"
+  },
+  {
+    "id": "market/sheetc.jpg",
+    "size": 225833,
+    "sha256": "d0797d2b58ffac4de3d4071beacae9603ed3ca0f63df636f5f90e13792376615"
+  },
+  {
+    "id": "market/sheeth.jpg",
+    "size": 32185,
+    "sha256": "8ef7c09594befafcf712abee45bb6034a21a1649d5ee80566edd72dddc102e37"
+  },
+  {
+    "id": "market/sheethd.jpg",
+    "size": 949806,
+    "sha256": "09ac46e07cca2bfcfc545dd3144fe7c8d39b76f2714255beb6f67c9dca62c70b"
+  },
+  {
+    "id": "market/sheetmax.jpg",
+    "size": 3543061,
+    "sha256": "4c17dee2f0b0bf502b3fe8ca78b901f3932fcb062dd9d13f43b9f6474e9b2d72"
+  },
+  {
+    "id": "market/sheetn.jpg",
+    "size": 50893,
+    "sha256": "5e25c8837277078373e3ce7479cc72889e851da914862e4d59e78666f7d97f5a"
+  },
+  {
+    "id": "market/sign.jpg",
+    "size": 74550,
+    "sha256": "3349c644329e08b7f2b21ec02fe985d6529270b6fb577f32314ca1a5da342f06"
+  },
+  {
+    "id": "market/tea.jpg",
+    "size": 64480,
+    "sha256": "59d75bd10402e1e100e8401d45d8f62e6e3d57def4e75bb0f3f744fdcb548f1b"
+  },
+  {
+    "id": "meadow/grass_medium_01/grass_medium_01.bin",
+    "size": 1006632,
+    "sha256": "f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f"
+  },
+  {
+    "id": "meadow/grass_medium_01/grass_medium_01.gltf",
+    "size": 27110,
+    "sha256": "3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85"
+  },
+  {
+    "id": "meadow/grass_medium_01/mask.jpg",
+    "size": 447537,
+    "sha256": "90ad8db2b471de6b61597c60bc218d1295c4bf68230be9083aa2001b9067b2e2"
+  },
+  {
+    "id": "meadow/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+    "size": 679518,
+    "sha256": "9a3a30f72bc02f4398967c5b08f2d20cce30bd423a2613b42a727034296fa3ae"
+  },
+  {
+    "id": "meadow/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+    "size": 395673,
+    "sha256": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050"
+  },
+  {
+    "id": "meadow/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+    "size": 956166,
+    "sha256": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e"
+  },
+  {
+    "id": "meadow/grass_medium_02/grass_medium_02.bin",
+    "size": 272048,
+    "sha256": "aa8493bc1544a89e08bf440c7ba361042bfe6ea48b1fefc7e4af2dfff42fdf4a"
+  },
+  {
+    "id": "meadow/grass_medium_02/grass_medium_02.gltf",
+    "size": 8864,
+    "sha256": "7037f8d2dfc6aeec0bf72f4eeb96cfa3f6b3a5e6c6f0bc5de537c055b2fd5d04"
+  },
+  {
+    "id": "meadow/grass_medium_02/mask.jpg",
+    "size": 114863,
+    "sha256": "5d832bb55433c8f401b314d5b7676b427e86ed74f4feb124bfae1581e38a772c"
+  },
+  {
+    "id": "meadow/grass_medium_02/textures/grass_medium_02_arm_1k.jpg",
+    "size": 241181,
+    "sha256": "f0d57bfd95bff7710526b49d47cf2326ee3796e425639d53b983d1472480b57d"
+  },
+  {
+    "id": "meadow/grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+    "size": 161235,
+    "sha256": "91ae99005b449011aceb207a68a937258fd9bfd66ff367d344c50398b1df389c"
+  },
+  {
+    "id": "meadow/grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg",
+    "size": 118146,
+    "sha256": "0b464550366ed72a6cad9c357e19ac4c83fc9adc87272771479138129853b300"
+  },
+  {
+    "id": "meadow/periwinkle_plant/mask.jpg",
+    "size": 154029,
+    "sha256": "b8da8db432705c834e35bb6334f21ef420f6b1fdbe02695718a4030f34a9b0ff"
+  },
+  {
+    "id": "meadow/periwinkle_plant/periwinkle_plant.bin",
+    "size": 1859752,
+    "sha256": "f039855d84d59f764838285c2b041a5cf255d103afc856e219a62482826d9655"
+  },
+  {
+    "id": "meadow/periwinkle_plant/periwinkle_plant.gltf",
+    "size": 15189,
+    "sha256": "df781eea76123fc6eee97e6e8d466743e3a5fb08e1a2c3f5025a57e090d2cc55"
+  },
+  {
+    "id": "meadow/periwinkle_plant/textures/periwinkle_plant_arm_1k.jpg",
+    "size": 281673,
+    "sha256": "d964e2e1118c2ca88c137b45590f48d83d3471fef48e913cbd57bf7122bbe4a3"
+  },
+  {
+    "id": "meadow/periwinkle_plant/textures/periwinkle_plant_diff_1k.jpg",
+    "size": 349879,
+    "sha256": "32d61084e6c07fa3ca8e03b35b347a12717f971efc90e8fe1185931ee2298c56"
+  },
+  {
+    "id": "meadow/periwinkle_plant/textures/periwinkle_plant_nor_gl_1k.jpg",
+    "size": 418428,
+    "sha256": "36d2464e7500f741500228b955c1fb0f26d954e869bd26f93dd25c0fafc5087d"
+  },
+  {
+    "id": "plastered_wall_02_ao.jpg",
+    "size": 36313,
+    "sha256": "d2a6a183eb2f4c86afc70e42ebe1724f9a3cc8465b620222f5bdf39e6c8172fc"
+  },
+  {
+    "id": "plastered_wall_02_diff.jpg",
+    "size": 436395,
+    "sha256": "0a316ffd3f953a902325c06afb5a5863bbf71d13a353f9d85378562adca79603"
+  },
+  {
+    "id": "plastered_wall_02_nor_gl.jpg",
+    "size": 110584,
+    "sha256": "98926c0bfa69d2379bc6c58596491c27a33fba13587313e819d3e33fb6f64576"
+  },
+  {
+    "id": "plastered_wall_02_rough.jpg",
+    "size": 1847,
+    "sha256": "e4bead64c01f6fc1c713e6d81f7f4862397550b882f672200c51d84b65a44278"
+  },
+  {
+    "id": "player-face.jpg",
+    "size": 131619,
+    "sha256": "f5b926165618fdec8031b388f2cc4b2acb8130a736c16bdbfafb5c46b95a6999"
+  },
+  {
+    "id": "rusty_corrugated_iron_ao.jpg",
+    "size": 32529,
+    "sha256": "a5127f076ccb01008d0a9dde57ccde67de03b550ccf0d0a5e5bced8708f8b9ec"
+  },
+  {
+    "id": "rusty_corrugated_iron_diff.jpg",
+    "size": 619706,
+    "sha256": "2525deb17323eefe39e8a90c6384033e31832b6aa9736bea27f81f4148508087"
+  },
+  {
+    "id": "rusty_corrugated_iron_nor_gl.jpg",
+    "size": 67249,
+    "sha256": "867ef06c05cd0255e971e5a042788b19122c10b3800224126e4bef2061d702dd"
+  },
+  {
+    "id": "rusty_corrugated_iron_rough.jpg",
+    "size": 15184,
+    "sha256": "644ebb453259f22f21cc529e6dadbc780110f61b197f7d10cbebaa61787a6ebc"
+  },
+  {
+    "id": "rusty_metal_sheet_ao.jpg",
+    "size": 13909,
+    "sha256": "ed010c7aafc359aaf5f07d55d6a91340f4ab4618e4f3c123d06663a27fccd871"
+  },
+  {
+    "id": "rusty_metal_sheet_diff.jpg",
+    "size": 116824,
+    "sha256": "d286383c13c063c22c656526139460849fced99d55be7362d47324c9f4fa6ecd"
+  },
+  {
+    "id": "rusty_metal_sheet_diff.ktx2",
+    "size": 128170,
+    "sha256": "4a1427f9422a63a426ab48ffda595a3460b18eb7d1074fd8f0c22c31bdd35d8f"
+  },
+  {
+    "id": "rusty_metal_sheet_nor_gl.jpg",
+    "size": 12050,
+    "sha256": "7ccce717e25351fc584835c462ee83777d49178b1b23aec853d8d44a143e85c0"
+  },
+  {
+    "id": "rusty_metal_sheet_rough.jpg",
+    "size": 49570,
+    "sha256": "b91190ec1f8c10035735f6981c0c80ae41e87620b5fabe3f3eb450b08debe79e"
+  },
+  {
+    "id": "thatch_roof_angled_ao.jpg",
+    "size": 88663,
+    "sha256": "4c1a829c380a361ce75f9e741d5304f0e2a1b40f5364c9abf498dc637cb958d6"
+  },
+  {
+    "id": "thatch_roof_angled_diff.jpg",
+    "size": 860319,
+    "sha256": "ad84b9bf0a826c6e573f4bac09a0b96f33aec673a7e31cdd360667dc355f3599"
+  },
+  {
+    "id": "thatch_roof_angled_diff.ktx2",
+    "size": 233280,
+    "sha256": "f97ac569e9420e17e5a5363c15d5213e0c9e759d606d03cb73574bc12f2deb0b"
+  },
+  {
+    "id": "thatch_roof_angled_nor_gl.jpg",
+    "size": 197384,
+    "sha256": "2799cb1c1f83c202ffc95ba4b07785c586cecea81831da33ad7167e77728e6e9"
+  },
+  {
+    "id": "thatch_roof_angled_rough.jpg",
+    "size": 47689,
+    "sha256": "11198246246da94435633d77b70b9141e90b03f378709ec16f674808a40fc797"
+  },
+  {
+    "id": "tree_stump_02.glb",
+    "size": 273828,
+    "sha256": "498650eff2f1b1508f1a54fb6f10d1f214363cef3467700ea47377014a3bf521"
+  },
+  {
+    "id": "wicker_basket_01.glb",
+    "size": 229432,
+    "sha256": "60071410816b2d18edfd7a86729256359aa099578eb7ae3a482d06365c527c9c"
+  },
+  {
+    "id": "wood_planks_dirt_ao.jpg",
+    "size": 6739,
+    "sha256": "841f8f3370cca0d0646103b04682b9e5b8c4e261f60a4e0d27fb0761dae96522"
+  },
+  {
+    "id": "wood_planks_dirt_diff.jpg",
+    "size": 918123,
+    "sha256": "230bb4aabaebde24ead3ae593a48f8f45e93705aaf3cfdc438589bb49c2a7af3"
+  },
+  {
+    "id": "wood_planks_dirt_diff.ktx2",
+    "size": 236402,
+    "sha256": "191841fcee69f118e16464c7bb4bcf6b967ee3e4f78f5a5c538458765f678f4f"
+  },
+  {
+    "id": "wood_planks_dirt_nor_gl.jpg",
+    "size": 30258,
+    "sha256": "10b0f86b644c6dcb8cc5172bad9e09f4f11499c98ababf35e42541c2647be109"
+  },
+  {
+    "id": "wood_planks_dirt_rough.jpg",
+    "size": 29997,
+    "sha256": "92cab6fbfae8dc448228cee6e1fe6a894cf6f4153f7d83247d162aeece1719ac"
+  },
+  {
+    "id": "wooden_broom.glb",
+    "size": 398328,
+    "sha256": "18468b33d28a66a3d1fb998508b829cbfe29f8b8154357b465413cfb0fba05fc"
+  },
+  {
+    "id": "wooden_bucket_01.glb",
+    "size": 204624,
+    "sha256": "2e2428b1151686dc0fea3ce74ad4226383df44d8eb6abb0e05c09d78b5672037"
+  },
+  {
+    "id": "wooden_crate_01.glb",
+    "size": 205064,
+    "sha256": "d814a025cdc2eb8dd15944887d7dbf097b32ed8166269f94b803777ac1b7bee2"
+  },
+  {
+    "id": "wooden_stool_02.glb",
+    "size": 226448,
+    "sha256": "b1cfe6a98247ddf067acfe45eaa7a9e06637a6b886d9d58e9d20e5f53582e59f"
+  },
+  {
+    "id": "worn_mossy_plasterwall_ao.jpg",
+    "size": 25258,
+    "sha256": "526e84cfa0c59d318aa43b9e225ab98a8fa382fa2cd377ba12f723784cab8606"
+  },
+  {
+    "id": "worn_mossy_plasterwall_diff.jpg",
+    "size": 190627,
+    "sha256": "b2b233879ccae002e54886e3e08ff21e99df75369d814e93e8823375b04bf004"
+  },
+  {
+    "id": "worn_mossy_plasterwall_diff.ktx2",
+    "size": 146342,
+    "sha256": "adb0b4c3daa2717b5cadbd08f50b046e9d7b67d6f5c519afaa08e8e9ebe6f7e0"
+  },
+  {
+    "id": "worn_mossy_plasterwall_nor_gl.jpg",
+    "size": 72741,
+    "sha256": "b3a93d7deccf7cc0b35f61ab33cf5dd579ea5dc9afee027fabe09e2dc2b5a15d"
+  },
+  {
+    "id": "worn_mossy_plasterwall_rough.jpg",
+    "size": 41197,
+    "sha256": "ce10a4ac73bfa3311f9db416d2307fb32a126c9f9d393d1b4a4eeb01a580f759"
+  }
+]

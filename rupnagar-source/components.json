@@ -1,0 +1,6271 @@
+{
+  "registry": [
+    {
+      "persistentID": "home-05-018.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-018.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-018"
+    },
+    {
+      "persistentID": "home-05-019.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-019.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-019"
+    },
+    {
+      "persistentID": "home-05-017.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-017.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-017"
+    },
+    {
+      "persistentID": "home-05-003.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-003.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-003"
+    },
+    {
+      "persistentID": "home-05-004.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-05-004.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-05-004"
+    },
+    {
+      "persistentID": "home-03-000.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-03-000.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-03-000"
+    },
+    {
+      "persistentID": "home-17-009.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-17-009.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-009"
+    },
+    {
+      "persistentID": "home-06-004.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-06-004.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-004"
+    },
+    {
+      "persistentID": "home-17-010.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-17-010.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-010"
+    },
+    {
+      "persistentID": "home-06-005.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-06-005.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-005"
+    },
+    {
+      "persistentID": "home-17-003.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-17-003.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-17-003"
+    },
+    {
+      "persistentID": "home-06-024.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-06-024.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-06-024"
+    },
+    {
+      "persistentID": "home-18-001.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-001.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-001"
+    },
+    {
+      "persistentID": "home-18-000.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-18-000.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-000"
+    },
+    {
+      "persistentID": "home-03-016.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-03-016.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-03-016"
+    },
+    {
+      "persistentID": "home-18-002.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-18-002.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-002"
+    },
+    {
+      "persistentID": "home-00-005.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-00-005.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-00-005"
+    },
+    {
+      "persistentID": "home-18-008.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-18-008.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-18-008"
+    },
+    {
+      "persistentID": "home-31-000.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-31-000.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-31-000"
+    },
+    {
+      "persistentID": "home-07-026.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-026.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-026"
+    },
+    {
+      "persistentID": "home-07-014.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-014.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-014"
+    },
+    {
+      "persistentID": "home-07-013.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-07-013.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-013"
+    },
+    {
+      "persistentID": "home-02-006.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-02-006.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-02-006"
+    },
+    {
+      "persistentID": "home-07-025.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-07-025.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-07-025"
+    },
+    {
+      "persistentID": "home-04-029.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-029.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-029"
+    },
+    {
+      "persistentID": "home-04-030.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-030.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-030"
+    },
+    {
+      "persistentID": "home-04-003.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-003.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-003"
+    },
+    {
+      "persistentID": "home-04-004.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-004.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-004"
+    },
+    {
+      "persistentID": "home-04-031.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-031.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-031"
+    },
+    {
+      "persistentID": "home-04-028.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-028.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-028"
+    },
+    {
+      "persistentID": "home-04-018.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-018.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-018"
+    },
+    {
+      "persistentID": "home-04-017.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-017.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-017"
+    },
+    {
+      "persistentID": "home-04-019.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-04-019.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-019"
+    },
+    {
+      "persistentID": "home-02-039.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-02-039.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-02-039"
+    },
+    {
+      "persistentID": "home-04-020.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-020.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-020"
+    },
+    {
+      "persistentID": "home-04-036.entry",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.96,
+          2.36,
+          0.058
+        ],
+        "center": [
+          0.48,
+          1.18,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.5707963267948966,
+      "pivot": [
+        -0.48,
+        0.275,
+        3.025
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.veranda--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        -0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.veranda-outer--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        -2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.rear--1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 2.84,
+      "pivot": [
+        -0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.veranda-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -1.29,
+      "pivot": [
+        0.76,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.veranda-outer-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.72,
+          0.88,
+          0.058
+        ],
+        "center": [
+          -0.36,
+          0.44,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": 1.29,
+      "pivot": [
+        2.28,
+        1.36,
+        3.023
+      ],
+      "building": "home-04-036"
+    },
+    {
+      "persistentID": "home-04-036.rear-1",
+      "axis": "y",
+      "collision": {
+        "size": [
+          0.865,
+          1.1,
+          0.058
+        ],
+        "center": [
+          -0.4325,
+          0.55,
+          0
+        ]
+      },
+      "closed": 0,
+      "angle": -2.84,
+      "pivot": [
+        0.885,
+        1.29,
+        -3.025
+      ],
+      "building": "home-04-036"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "home-05-018",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-05-019",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-05-017",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-05-003",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-05-004",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-03-000",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-17-009",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-06-004",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-17-010",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-06-005",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-17-003",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-06-024",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-18-001",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-18-000",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-03-016",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-18-002",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-00-005",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-18-008",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-31-000",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-07-026",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-07-014",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-07-013",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-02-006",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-07-025",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-029",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-030",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-003",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-004",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-031",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-028",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-018",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-017",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-019",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-02-039",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-020",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    },
+    {
+      "id": "home-04-036",
+      "hinges": 7,
+      "batches": 7,
+      "instances": 28
+    }
+  ],
+  "remaining": 0
+}

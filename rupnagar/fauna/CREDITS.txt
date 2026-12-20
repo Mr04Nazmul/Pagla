@@ -1,0 +1,5 @@
+Adapted from 0 A.D. by Wildfire Games http://www.wildfiregames.com/
+https://github.com/0ad/0ad/tree/master/binaries/data/mods/public/
+All animal caches (.bin, .json), skin textures and audio in this folder are licensed under CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+Original copyright notices and terms in art.txt and audio.txt. Source paths listed in sources.
+Changes by Amar Gram: skinning and rescaling, quantized vertex animation baking, WebP textures, mono MP3 conversion. See bake-fauna.py.
