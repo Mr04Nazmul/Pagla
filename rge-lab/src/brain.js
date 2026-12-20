@@ -1,0 +1,1 @@
+export function createBrainAdapter(Brain, options = {}) { const brain = new Brain(options); return { brain, decide(sensors, time) { return brain.update(sensors, time) }, snapshot() { return brain.snapshot?.() ?? null }, restore(value) { brain.restore?.(value) } } }
