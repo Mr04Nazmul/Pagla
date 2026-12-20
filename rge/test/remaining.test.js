@@ -1,0 +1,3 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import {createNavigation} from '../src/navigation.js'; import {createActiveRagdoll} from '../src/ragdoll.js';
+test('navigation finds a road path',()=>{const n=createNavigation({nodes:[{id:'a'},{id:'b'},{id:'c'}],edges:[{from:'a',to:'b'},{from:'b',to:'c'}]});assert.deepEqual(n.findPath('a','c').map(x=>x.id),['a','b','c'])});
+test('ragdoll motors only run while enabled',()=>{let calls=0;const r=createActiveRagdoll({bodies:[{motor(){calls++}}]});r.fixedUpdate(.01);assert.equal(calls,0);r.enable();r.fixedUpdate(.01);assert.equal(calls,1)});
