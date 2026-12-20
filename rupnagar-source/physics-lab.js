@@ -58,6 +58,7 @@ renderer.setAnimationLoop(now=>{
     people.update(1/60)
   }
   button.disabled=!actor.model||!!actor.fall
+  select.disabled=!!actor.fall
   state.textContent=actor.fall?'শরীরের ১৪টি অংশে ফিজিক্স চলছে…':actor.model?actor.name+' · '+actor.cfg.mass+' কেজি · প্রস্তুত':'মডেল লোড হচ্ছে…'
   const {clientWidth:w,clientHeight:h}=renderer.domElement
   if(renderer.domElement.width!==Math.round(w*renderer.getPixelRatio())||renderer.domElement.height!==Math.round(h*renderer.getPixelRatio())){
